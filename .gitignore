@@ -1,0 +1,50 @@
+# Python
+*.pyc
+__pycache__/
+
+# Build artifacts
+*.map
+*.dblite
+*.elf
+*.hex
+*.axf
+*.exe
+*.pdb
+*.idb
+*.ilk
+*.o
+*.obj
+*.out
+*.bak
+*.dep
+*.lib
+*.i
+*.d
+*.uimg
+*.uvguix*
+
+# Directories
+build/
+Debug/
+DebugConfig/
+RTE/
+settings/
+.vscode/
+documentation/html/
+
+# Config backups
+*.old
+
+# Misc
+*~
+.DS_Stor*
+GPATH
+GRTAGS
+GTAGS
+JLinkLog.txt
+JLinkSettings.ini
+cconfig.h
+/makefile.targets
+
+# Claude local settings
+.claude/settings.local.json
